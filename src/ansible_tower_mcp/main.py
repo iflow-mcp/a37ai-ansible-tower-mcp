@@ -1532,6 +1532,10 @@ def get_metrics() -> str:
                 return json.dumps({"status": "error", "message": str(e)})
 
 # Main entry point
+def main():
+    """Main entry point for the MCP server."""
+    mcp.run(transport='stdio')
+
 if __name__ == "__main__":
     # Initialize and run the server
-    mcp.run(transport='stdio')
+    main()
